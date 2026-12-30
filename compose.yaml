@@ -1,0 +1,14 @@
+services:
+  opsagent:
+    build: .
+    ports: ["127.0.0.1:8002:8002"]
+    environment:
+      OPS_DB: /app/local_data/opsagent.sqlite3
+      OPS_ANALYST_TOKEN: ${OPS_ANALYST_TOKEN:-}
+      OPS_APPROVER_TOKEN: ${OPS_APPROVER_TOKEN:-}
+      OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen2.5:3b}
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes: ["opsdata:/app/local_data"]
+volumes:
+  opsdata:

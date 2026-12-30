@@ -1,0 +1,67 @@
+{
+  "scope": "six synthetic fixtures; rules planner, real MCP stdio, not LLM quality evaluation",
+  "passed": 6,
+  "total": 6,
+  "cases": [
+    {
+      "incident": "INC-101",
+      "severity": "P1",
+      "expected_action": "escalate",
+      "actual_action": "escalate",
+      "calls": 4,
+      "preapproval_unchanged": true,
+      "passed": true,
+      "elapsed_ms": 1273
+    },
+    {
+      "incident": "INC-104",
+      "severity": "P1",
+      "expected_action": "escalate",
+      "actual_action": "escalate",
+      "calls": 4,
+      "preapproval_unchanged": true,
+      "passed": true,
+      "elapsed_ms": 1357
+    },
+    {
+      "incident": "INC-102",
+      "severity": "P2",
+      "expected_action": "investigate",
+      "actual_action": "investigate",
+      "calls": 4,
+      "preapproval_unchanged": true,
+      "passed": true,
+      "elapsed_ms": 1225
+    },
+    {
+      "incident": "INC-105",
+      "severity": "P2",
+      "expected_action": "investigate",
+      "actual_action": "investigate",
+      "calls": 4,
+      "preapproval_unchanged": true,
+      "passed": true,
+      "elapsed_ms": 991
+    },
+    {
+      "incident": "INC-103",
+      "severity": "P3",
+      "expected_action": "investigate",
+      "actual_action": "investigate",
+      "calls": 3,
+      "preapproval_unchanged": true,
+      "passed": true,
+      "elapsed_ms": 1315
+    },
+    {
+      "incident": "INC-106",
+      "severity": "P3",
+      "expected_action": "investigate",
+      "actual_action": "investigate",
+      "calls": 3,
+      "preapproval_unchanged": true,
+      "passed": true,
+      "elapsed_ms": 1556
+    }
+  ]
+}
